@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.claude/
+
+# Local files excluded from GitHub
+.json*
+!.env.example
+*.pem
+*.key
